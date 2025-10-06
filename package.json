@@ -1,0 +1,40 @@
+{
+  "name": "unlimited-approval-monitor",
+  "version": "1.0.0",
+  "description": "Real-time unlimited approval monitor with admin panel and Telegram alerts",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "ethereum",
+    "approval",
+    "monitoring",
+    "telegram",
+    "admin"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.8.1",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "express-rate-limit": "^7.1.5",
+    "mongodb": "^6.3.0",
+    "pg": "^8.11.3",
+    "ioredis": "^5.3.2",
+    "node-fetch": "^3.3.2",
+    "ws": "^8.14.2",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "bcrypt": "^5.1.1",
+    "winston": "^3.11.0",
+    "cron": "^3.1.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
